@@ -10,6 +10,7 @@ import os
 from pathlib import Path
 
 # Order first, ingredients second, checking last.
+# Revised once by hand: 'assembling' over 'turning'.
 LINE = ("Close the door. The pickle and the expired ranch are "
         "not assembling into a lasagna, no matter how often "
         "you check.")
